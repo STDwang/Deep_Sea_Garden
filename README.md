@@ -6,6 +6,10 @@
 
 > 如果你喜欢这个零引擎纯 WebGPU 实时生成的海底世界，欢迎点个 **Star ⭐** 支持一下！
 
+<p align="center">
+  <img src="./docs/screenshots/deep-sea-garden.webp" alt="深海花园 Deep Sea Garden WebGPU 实机截图" width="100%" />
+</p>
+
 ---
 
 ## 海底有什么
