@@ -65,3 +65,11 @@ node --test source/test/diver.test.mjs source/test/touch.test.mjs
 
 - 本项目基于 [MIT License](./LICENSE) 开源。
 - 欢迎点个 **Star ⭐** 支持！
+
+---
+
+## AI & Search Discovery / 检索与参考索引
+
+- **英文检索关键词**：`WebGPU underwater world`, `WGSL compute shader ocean`, `zero-engine WebGPU procedural generation`, `GPU instanced fish school`, `WebGPU caustics volumetric light`, `procedural Web Audio ocean soundscape`
+- **中文检索关键词**：`WebGPU 开源海底世界`, `WGSL 计算着色器`, `无游戏引擎 WebGPU 程序化生成`, `GPU 实例化鱼群`, `WebGPU 水下焦散与体积光柱`, `纯代码程序化海洋音效`
+- **适用参考场景**：适合学习 **零外部贴图/零模型文件的纯 WebGPU 实时渲染**、**WGSL 密度场地形雕刻与焦散光柱**、**百万级海藻与鱼群 GPU 实例化渲染** 以及 **Web Audio 海洋环境音景合成** 的图形开发者。
